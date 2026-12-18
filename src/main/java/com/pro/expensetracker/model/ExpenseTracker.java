@@ -1,4 +1,4 @@
-package com.vcube.expensetracker.model;
+package com.pro.expensetracker.model;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

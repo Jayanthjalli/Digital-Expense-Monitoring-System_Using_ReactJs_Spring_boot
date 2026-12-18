@@ -1,4 +1,4 @@
-package com.vcube.expensetracker.controller;
+package com.pro.expensetracker.controller;
 
 import java.util.List;
 
@@ -13,8 +13,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.vcube.expensetracker.model.ExpenseTracker;
-import com.vcube.expensetracker.service.ExpenseTrackerService;
+import com.pro.expensetracker.model.ExpenseTracker;
+import com.pro.expensetracker.service.ExpenseTrackerService;
 
 //Creating Mapping 
 //http://localhost:9999/expense/getExpenses

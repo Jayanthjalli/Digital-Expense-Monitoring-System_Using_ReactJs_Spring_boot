@@ -1,12 +1,12 @@
-package com.vcube.expensetracker.service;
+package com.pro.expensetracker.service;
 
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.vcube.expensetracker.model.ExpenseTracker;
-import com.vcube.expensetracker.repo.ExpenseTrackerRepo;
+import com.pro.expensetracker.model.ExpenseTracker;
+import com.pro.expensetracker.repo.ExpenseTrackerRepo;
 
 //Implementing Business logics in Service Layer 
 @Service

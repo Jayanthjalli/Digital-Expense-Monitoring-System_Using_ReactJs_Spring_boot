@@ -1,8 +1,8 @@
-package com.vcube.expensetracker.service;
+package com.pro.expensetracker.service;
 
 import java.util.List;
 
-import com.vcube.expensetracker.model.ExpenseTracker;
+import com.pro.expensetracker.model.ExpenseTracker;
 
 //interface tells What to do --> Declaration 
 public interface ExpenseTrackerService {

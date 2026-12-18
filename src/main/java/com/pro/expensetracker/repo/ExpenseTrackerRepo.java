@@ -1,11 +1,11 @@
-package com.vcube.expensetracker.repo;
+package com.pro.expensetracker.repo;
 
 import java.util.List;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.vcube.expensetracker.model.ExpenseTracker;
+import com.pro.expensetracker.model.ExpenseTracker;
 
 @Repository
 public interface ExpenseTrackerRepo extends JpaRepository<ExpenseTracker, Long> {
